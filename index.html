@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Sansita+Swashed:wght@300..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Verde Ação</title>
+  </head>
+  <body>
+    <header class="cabecalho">
+      <h2 class="titulo-cabecalho">Verde Ação</h2>
+      <nav class="nav-cabecalho">
+        <a href="#" class="link-cabecalho">Atividades</a>
+        <a href="#" class="link-cabecalho">Cadastre-se</a>
+      </nav>
+    </header>
+    <main>
+      <section class="section-bgimage">
+        <h1>Verde Ação</h1>
+        <p>
+          Ser voluntário na Verde Ação é plantar esperança e colher
+          transformação. Juntos, cuidamos do planeta e inspiramos mudanças
+          reais!
+        </p>
+        <button>Quero ser voluntário</button>
+      </section>
+
+      <section class="section-cards">
+        <div class="card">
+          <img src="assets/images/girassol.png" alt="Imagem de girassóis" />
+          <h3>Plantio de Mudas</h3>
+          <p>Cada muda plantada ajuda a restaurar o meio ambiente</p>
+          <button>Ver mais</button>
+        </div>
+        <div class="card">
+          <img src="assets/images/criancas.png" alt="Imagem de crianças" />
+          <h3>Educação Ambiental</h3>
+          <p>Promove oficinas e rodas de conversas</p>
+          <button>Ver mais</button>
+        </div>
+        <div class="card">
+          <img src="assets/images/plantacao.png" alt="Imagem de plantação" />
+          <h3>Cuidados</h3>
+          <p>Ajude a manter areas preservadas</p>
+          <button>Ver mais</button>
+        </div>
+        <div class="card">
+          <img src="assets/images/florestas.png" alt="Imagem de floresta" />
+          <h3>Mapeamento</h3>
+          <p>Indentifique areas que precisam de mapeamento</p>
+          <button>Ver mais</button>
+        </div>
+      </section>
+
+      <section class="section-form">
+        <h2>Cadastre-se como voluntário</h2>
+        <p>
+          Faça parte de ações que transformam o mundo. Com pequenas atitudes,
+          você pode gerar grandes impactos na natureza e na comunidade
+        </p>
+        <form>
+          <div>
+            <label for="name">Nome:</label>
+            <input type="text" name="name" id="name" placeholder="Nome" />
+          </div>
+          <div>
+            <label for="email">E-mail:</label>
+            <input type="email" name="email" id="email" placeholder="E-mail" />
+          </div>
+          <div>
+            <label for="city">Cidade:</label>
+            <input type="text" name="city" id="city" placeholder="Cidade" />
+          </div>
+          <div>
+            <label for="activity">Atividade:</label>
+            <select name="activity">
+              <option selected disabled>Selecione atividade</option>
+              <option value="planting">Plantio de Mudas</option>
+              <option value="education">Educação Ambiental</option>
+              <option value="care">Cuidados</option>
+              <option value="mapping">Mapeamento</option>
+            </select>
+          </div>
+          <button type="submit">Cadastrar</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&#64; todos os direitos reservados</p>
+    </footer>
+  </body>
+</html>
